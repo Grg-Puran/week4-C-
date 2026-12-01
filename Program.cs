@@ -44,6 +44,14 @@
 
                     Console.WriteLine($"SumAll(1, 2, 3, 4, 5): {demo.SumAll(1, 2, 3, 4, 5)}");
                     Console.WriteLine();
+                    // ---- Task 4 ----
+                    Player defaultPlayer = new Player();
+                    Player configuredPlayer = new Player("Amina", 3, 100);
+
+                    Console.WriteLine($"Default player: {defaultPlayer.PlayerName}, level {defaultPlayer.Level}, health {defaultPlayer.Health}");
+                    Console.WriteLine($"Configured player: {configuredPlayer.PlayerName}, level {configuredPlayer.Level}, health {configuredPlayer.Health}");
+                    Console.WriteLine();
+
 
 
 
